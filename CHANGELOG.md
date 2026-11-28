@@ -2,6 +2,10 @@
 
 Changes to the Kuki Research Bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`).
 
+## 0.2.70 (2026-11-28)
+
+- The DOI in the README (Citing) and the tour (The book)
+
 ## 0.2.69 (2026-11-28)
 
 - The book on Zenodo: the PDF with its DOI; the DOI in Cite this version, the book row, Versions ▾ and About

@@ -1,7 +1,8 @@
 # Kuki Research Bench
 
-**Version:** 0.2.69 (bench-kit 1.9.15)  
-**Live:** https://vector-humanities.github.io/kuki-bench/
+**Version:** 0.2.70 (bench-kit 1.9.15)  
+**Live:** https://vector-humanities.github.io/kuki-bench/  
+**The book:** [https://doi.org/10.5281/zenodo.24631692](https://doi.org/10.5281/zenodo.24631692) (Zenodo)
 
 A research bench for reading the vector translation of Kuki Shūzō's 偶然性の問題 (*The Problem of Contingency*, Iwanami Shoten, 1935) beside its source. It is built on [bench-kit](https://github.com/critical-code-studies/bench-kit), from its translation template, and reads a translation made by the [vector translation method](https://github.com/vector-humanities/vector-translation).
 
@@ -62,6 +63,14 @@ To add another such character: take it from a font that has it, with fontTools (
 ## Link previews
 
 A link to the bench shared on LinkedIn, Bluesky, Mastodon, Slack and the like shows a card: the title "Kuki Research Bench: The Problem of Contingency", a line on what the bench holds, and `img/og.jpg`, a picture 1200 × 627 of Pages on p. 81 with a sentence of the translation and its columns on the page lit. The card comes from the Open Graph and Twitter tags in `index.html`, which the services read without running the page; `kit/tools/release.js` writes them at each release from `about.card` in `js/config.js`, and gives the picture's address a version taken from its bytes, so a new picture is fetched afresh; the Library page's card uses the same picture. A service keeps the card it first made for an address for some days: LinkedIn's Post Inspector reads the address again, and an address it has not seen (such as `?v=translation&tab=book`) gets a fresh card.
+
+## Citing
+
+The translation is cited as the typeset book, from its Zenodo record (Harvard):
+
+> Kuki, S. (2026 [1935]) *The Problem of Contingency*. Translated by D. M. Berry. Preliminary edition, version 1.1. Brighton: Vector Humanities Press. Available at: https://doi.org/10.5281/zenodo.24631692.
+
+The DOI 10.5281/zenodo.24631692 names version 1.1; the concept DOI [10.5281/zenodo.24631691](https://doi.org/10.5281/zenodo.24631691) resolves to the latest version. On the bench, Versions ▸ This version ▸ Cite this version gives the same citation for the translation; the literal translation, which is not in the book, is cited with the bench's address. Share highlight cites a page of the 1948 printing.
 
 ## Running it locally
 

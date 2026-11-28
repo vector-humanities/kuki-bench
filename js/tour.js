@@ -5,7 +5,7 @@
 (function (root) {
   'use strict';
   var B = root.SW.BENCH;
-  B.tourOffer = 'A short tour shows the pages, the glossary and the changes (five stops, about a minute).';
+  B.tourOffer = 'A short tour shows the pages, the glossary and the changes (six stops, about a minute).';
   B.tours = {
     welcome: { title: 'Welcome to the bench', stops: [
       { title: 'The pages', v: 'translation', tab: 'book', focus: '#tabs [data-tab="book"]',
@@ -17,7 +17,9 @@
       { title: 'The changes', v: 'translation', tab: 'changes', focus: '#tabs [data-tab="changes"]',
         text: 'Every change in the change lists, by its origin, and whether it is in the text now.' },
       { title: 'Search the source', v: 'translation', tab: 'search', focus: '#tabs [data-tab="search"]',
-        text: 'A source word in the source’s OCR and in the translations.' }
+        text: 'A source word in the source’s OCR and in the translations.' },
+      { title: 'The book', v: 'translation', tab: 'about', focus: '[data-menu="versions"]',
+        text: 'The translation typeset as a book, a PDF of 238 pages, on this version’s page and at the foot of Versions ▾. It is published on Zenodo with the DOI 10.5281/zenodo.24631692, and Cite this version gives the book’s citation with it.' }
     ] }
   };
 })(typeof window !== 'undefined' ? window : globalThis);
