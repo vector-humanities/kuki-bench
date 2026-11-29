@@ -1,6 +1,6 @@
 # Kuki Research Bench
 
-**Version:** 0.2.70 (bench-kit 1.9.15)  
+**Version:** 0.2.71 (bench-kit 1.9.15)  
 **Live:** https://vector-humanities.github.io/kuki-bench/  
 **The book:** [https://doi.org/10.5281/zenodo.24631692](https://doi.org/10.5281/zenodo.24631692) (Zenodo)
 

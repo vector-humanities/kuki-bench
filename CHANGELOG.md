@@ -2,6 +2,10 @@
 
 Changes to the Kuki Research Bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`).
 
+## 0.2.71 (2026-11-29)
+
+- The Library: Ebersolt's thesis and fourteen articles, chapters and translations on Kuki; Dufourmont's review of his book
+
 ## 0.2.70 (2026-11-28)
 
 - The DOI in the README (Citing) and the tour (The book)
