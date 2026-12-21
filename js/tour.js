@@ -21,7 +21,7 @@
       { title: 'The book', v: 'translation', tab: 'about', focus: '[data-menu="versions"]',
         text: 'The translation typeset as a book, a PDF of 238 pages, on this version’s page and at the foot of Versions ▾. It is published on Zenodo with the DOI 10.5281/zenodo.24631692, and Cite this version gives the book’s citation with it.' },
       { title: 'The Library', v: 'translation', tab: 'library', focus: '[data-libview="cat"]',
-        text: 'The book’s editions and translations and the scholarship on it. This button opens the Zettelkasten, the card catalogue named after Niklas Luhmann’s slip box. ▤ Keyword index goes in by a keyword to a few cards and on from each card by what it refers to. The two cards copy as a picture, and the thread exports to Word or Markdown.' }
+        text: 'The book’s editions and translations and the scholarship on it. This button opens the Zettelkasten, the card catalogue named after Niklas Luhmann’s slip box. ▤ Keyword index goes in by a keyword to a few cards and on from each card by what it refers to. The two cards copy as a picture, the thread exports to Word or Markdown, and Share gives a link that opens the same thread.' }
     ] }
   };
 })(typeof window !== 'undefined' ? window : globalThis);

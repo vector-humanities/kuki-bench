@@ -1,6 +1,6 @@
 # Kuki Research Bench
 
-**Version:** 0.2.73 (bench-kit 1.9.17)  
+**Version:** 0.2.74 (bench-kit 1.9.18)  
 **Live:** https://vector-humanities.github.io/kuki-bench/  
 **The book:** [https://doi.org/10.5281/zenodo.24631692](https://doi.org/10.5281/zenodo.24631692) (Zenodo)
 
@@ -22,7 +22,7 @@ The translation is preliminary (October–November 2026): the whole text is tran
 - **Glossary**: each Japanese term, its renderings, and where each rendering falls in the translation, section by section; ⚠ marks an English word that renders more than one Japanese term (determination: 規定 and, in the causal sense, 決定). Renderings are read with their case, so Ground (根據) and ground (理由), Encounter (邂逅) and encounter (遭遇), Modality (樣相性) and modality (樣相) are counted apart.
 - **Changes**: the change lists of the terminology pass and the read-through, each change at its page, with the Japanese where the list gives it, and whether it is in the text now.
 - **Search**: a Japanese word in a Tesseract OCR of the 1948 printing, old character forms read as new, each hit linked to its page. That OCR reads the vertical columns as horizontal lines and is unreliable (it reads 偶然 as 借然 and never reads 邂逅); the page images are the source.
-- **Library**: Kuki's book in its editions and translations, and the scholarship on it, 159 records. Its card catalogue is the **Zettelkasten** (slip box), named after the one Niklas Luhmann kept, with drawers by author, title, subject or relevance. **▤ Keyword index** goes through it the way Luhmann went through his box. A keyword (a subject, an author of two works or more, or a word shared by two titles) gives up to four cards, and each card refers on to up to six others, the steps kept as a thread. The two cards last shown copy as an image or download as PNG or PDF, and the thread exports to Word or Markdown or goes to My notes. A work's **Share** gives a link that opens it. A person whose name is written in two forms, romanised only and with the Japanese script, is for now two keywords.
+- **Library**: Kuki's book in its editions and translations, and the scholarship on it, 159 records. Its card catalogue is the **Zettelkasten** (slip box), named after the one Niklas Luhmann kept, with drawers by author, title, subject or relevance. **▤ Keyword index** goes through it the way Luhmann went through his box. A keyword (a subject, an author of two works or more, or a word shared by two titles) gives up to four cards, and each card refers on to up to six others, the steps kept as a thread. The two cards last shown copy as an image or download as PNG or PDF, and the thread exports to Word or Markdown or goes to My notes. **Share** in the Zettelkasten gives a link that opens the index at the same keyword with the same cards followed, and a work's **Share** gives a link that opens that work. Each author of a work is a keyword, and a person is one keyword however the name is written, romanised or with the Japanese script.
 - **Versions ▾**, **Findings**, **My notes** and **Help**, as in every bench-kit bench.
 
 ## The texts
