@@ -2,6 +2,10 @@
 
 Changes to the Kuki Research Bench. The bench keeps its own version numbers, raised by 0.0.1 with each change (the `?v=` on every script and stylesheet in `index.html`).
 
+## 0.2.73 (2026-12-21)
+
+- README and tour: the Library's Zettelkasten and keyword index
+
 ## 0.2.72 (2026-12-21)
 
 - bench-kit 1.9.17: the Library's Zettelkasten with a keyword index after Luhmann's; the Lens colour themes
